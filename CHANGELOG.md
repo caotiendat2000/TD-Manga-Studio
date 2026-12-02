@@ -4,6 +4,26 @@ Tất cả các bản phát hành chính thức của **TD Manga Studio** cho Wi
 
 ---
 
+## [v1.3.7 PRO] — 02/12/2026
+
+### Tính năng mới & Cải thiện nổi bật
+- **AI Web Gem (`Shift+Enter` — 0đ API):**
+  - Xóa chữ & SFX khó miễn phí qua Gemini Gem / ChatGPT Web, tự gom khung chọn chuẩn tỉ lệ, tự nhận ảnh từ Clipboard, cân màu 3 tầng + tự nuốt quầng viền mượt mà.
+  - Bổ sung thanh Toast hoàn tác/tinh chỉnh nhanh và tự khóa an toàn khi đổi tab chương.
+- **Che chữ dưới tranh / bóng thoại đè:**
+  - Quét che hoặc hiện lại từng phần chữ luồn dưới tóc, nhân vật hoặc bóng thoại đè; chạy chuẩn trên cả truyện màu lẫn bóng thoại trong suốt, hỗ trợ xuất PNG & `.PSD` đa layer, cỡ cọ `4..240` và thoát nhanh bằng `Esc`/`V`.
+- **Cọ Lấp dải màu (`P`) Laplace đa tầng & Thông suốt Cọ `R`/`B`/`S`/`Y`:**
+  - Nâng cấp giải mặt cong Laplace đa tầng thật theo toàn bộ mặt nạ nét vẽ hết lỗi hút ngược màu bẩn, bắt nét tức thì hết rơi nhịp.
+  - Cho phép Cọ xóa AI (`B`), Lấp màu (`P`), Sao chép (`S`) và Phục hồi (`Y`) sửa/xóa trực tiếp nét vừa vẽ bằng Cọ Manga (`R`) trong 1 bước `Ctrl+Z`.
+- **Webtoon mượt 0 đơ & TyperTools (`F5`):**
+  - Đưa lệnh Khôi phục ảnh gốc (`Ctrl+R`) chạy hoàn toàn trên luồng nền kèm mảnh Undo co khít vùng đổi, triệt tiêu màn trắng đục Windows trên trang Webtoon dài.
+  - Sửa triệt để đọc kịch bản `.docx` trong F5 (lọc ký tự ẩn Word, tách chuẩn Trang/SFX/lời thoại, chuột phải đổi dòng ghi chú).
+- **Bảo mật V137 & Online Setup v1.3.7:**
+  - Đóng gói Full Bảo Mật V137 (19 kho AES-256-GCM Vault, 66/66 PyArmor 9.2.7, xoay khóa IPC V137, ghim SHA-256 sidecar, phân quyền chuẩn WDAC/Smart App Control).
+  - Cập nhật `TD_Manga_Studio_Online_Setup.exe` v1.3.7 tải tốc độ cao từ GitHub Releases `v1.3.7` kèm xác thực đầy đủ kích thước, `tail_hash` và `SHA-256`.
+
+---
+
 ## [v1.3.4 PRO] — 26/11/2026
 
 ### Cải thiện & Sửa lỗi nổi bật

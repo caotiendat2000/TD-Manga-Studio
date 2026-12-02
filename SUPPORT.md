@@ -9,7 +9,7 @@ Cảm ơn bạn đã sử dụng **TD Manga Studio**! Nếu cần hỗ trợ cà
 
 ## 🐛 Báo lỗi hoặc đề xuất tính năng mới
 Bạn có thể tạo bài mới tại mục **[GitHub Issues](https://github.com/caotiendat2000/TD-Manga-Studio/issues/new/choose)** kèm theo:
-1. Phiên bản TD Manga Studio đang dùng *(ví dụ: `v1.3.4 PRO`)*.
+1. Phiên bản TD Manga Studio đang dùng *(ví dụ: `v1.3.7 PRO`)*.
 2. Hệ điều hành Windows & thông số máy cơ bản *(CPU / GPU nếu có)*.
 3. Ảnh chụp màn hình hoặc mô tả ngắn các bước tái hiện lỗi.
 
