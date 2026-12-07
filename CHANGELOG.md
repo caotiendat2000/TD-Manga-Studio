@@ -4,6 +4,21 @@ Tất cả các bản phát hành chính thức của **TD Manga Studio** cho Wi
 
 ---
 
+## [v1.3.8 PRO] — 08/12/2026
+
+### Tính năng mới & Cải thiện nổi bật
+- **📐 Bẻ / Méo chữ chuyên sâu (Bend & Perspective Text Studio):**
+  - Mở nhanh từ bảng công cụ bên phải (`Bẻ: 📐 Bẻ / Méo chữ`) hoặc menu chuột phải vào ô chữ.
+  - **Phối cảnh · Nghiêng:** Kéo 4 chấm tròn góc để bẻ phối cảnh 3D chuẩn Homography, kéo 4 thanh tròn bo viền giữa cạnh để trượt hình bình hành nghiêng góc thật, hỗ trợ giữ `Shift` kéo đối xứng/khóa trục và **6 dáng nhanh 1-click** (`Nghiêng phải`, `Nghiêng trái`, `Nghiêng lên`, `Thu đầu trên`, `Thu đầu dưới`, `Sâu sang phải`).
+  - **Uốn lưới tự do 3×3 (9 điểm) & 6 kiểu uốn có sẵn:** Nắn cong tự do từng nút lưới hoặc chọn `Vòm cung`, `Cầu vồng`, `Lá cờ`, `Lượn sóng`, `Phồng / Thóp`, `Dốc chéo` với 2 tay cầm hình thoi kéo trực tiếp ngay trên chữ (Độ cong & Bóp 2 đầu).
+  - **Thao tác trực quan, mượt mà:** Hoàn tác / Làm lại từng bước (`↶`/`↷`, `Ctrl+Z`/`Ctrl+Y`) ngay trong Popup, cuộn chuột thu phóng `50%–220%`, cảnh báo khung chéo góc, dựng lưới GPU `18×18` LOD `2×` xem trước trực tiếp 60–120 FPS và lưu bền vững vào `edits.json`.
+- **Xuất ảnh & `.PSD` sắc nét chuẩn in ấn:** Khử răng cưa `4-tap Supersampling` cho `PNG`/`JPG`/`WEBP`/`PDF`/`CBZ` và `.PSD` đa layer, giữ trọn Font/Viền/Gradient/23 SFX và đồng bộ 100% mặt nạ **Che chữ dưới tranh**.
+- **Bảo mật V138 & Online Setup v1.3.8:**
+  - Đóng gói Full Bảo Mật V138 (19 kho AES-256-GCM Vault `TD_VAULT_V138`, 66/66 module PyArmor 9.2.7, xoay khóa IPC `V138`, ghim SHA-256 sidecar, phân quyền chuẩn WDAC/Smart App Control).
+  - Cập nhật `TD_Manga_Studio_Online_Setup.exe` v1.3.8 tải tốc độ cao từ GitHub Releases `v1.3.8` kèm xác thực đầy đủ kích thước, `tail_hash` và `SHA-256`.
+
+---
+
 ## [v1.3.7 PRO] — 02/12/2026
 
 ### Tính năng mới & Cải thiện nổi bật

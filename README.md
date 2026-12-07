@@ -11,14 +11,14 @@
 <p><strong>Công cụ dịch truyện tranh toàn diện (All-in-One Studio): Quét chữ OCR đa ngôn ngữ · Xóa chữ AI LaMa &amp; tái tạo nền Halftone màu · Bộ 10 đầu bút Manga Vector GPU · Dịch theo ngữ cảnh &amp; Từ điển nhân vật · Chèn chữ TyperTools · 23 hiệu ứng chữ SFX · Xuất file thiết kế <code>.PSD</code> nhiều layer</strong></p>
 
 <p>
-  <a href="https://github.com/caotiendat2000/TD-Manga-Studio/releases/tag/v1.3.7"><img src="https://img.shields.io/badge/Version-1.3.7%20PRO-0284c7?style=for-the-badge" alt="Phiên bản mới nhất 1.3.7 PRO" /></a>
+  <a href="https://github.com/caotiendat2000/TD-Manga-Studio/releases/tag/v1.3.8"><img src="https://img.shields.io/badge/Version-1.3.8%20PRO-0284c7?style=for-the-badge" alt="Phiên bản mới nhất 1.3.8 PRO" /></a>
   <a href="https://github.com/caotiendat2000/TD-Manga-Studio/releases/latest"><img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20(64--bit)-1e293b?style=for-the-badge&amp;logo=windows" alt="Hệ điều hành Windows 10/11 64-bit" /></a>
   <a href="#huong-dan-cai-dat"><img src="https://img.shields.io/badge/D%C3%B9ng%20th%E1%BB%AD-3%20ng%C3%A0y%20mi%E1%BB%85n%20ph%C3%AD-10b981?style=for-the-badge" alt="Dùng thử 3 ngày miễn phí" /></a>
   <a href="#tinh-nang"><img src="https://img.shields.io/badge/UI-Rust%20Native%20%2B%20Offline%20AI-f59e0b?style=for-the-badge" alt="Rust Native UI và Offline AI" /></a>
 </p>
 
 <p class="td-cta-row">
-  <a class="td-btn td-btn-primary" href="https://github.com/caotiendat2000/TD-Manga-Studio/releases/download/v1.3.7/TD_Manga_Studio_Online_Setup.exe"><strong>⬇️ Tải Bản Cài Đặt Nhanh v1.3.7 (17.65 MB)</strong></a><span class="td-cta-sep"> &nbsp;|&nbsp; </span><a class="td-btn td-btn-secondary" href="https://www.youtube.com/@TDMangaStudio"><strong>🎬 Xem Video Hướng Dẫn</strong></a>
+  <a class="td-btn td-btn-primary" href="https://github.com/caotiendat2000/TD-Manga-Studio/releases/download/v1.3.8/TD_Manga_Studio_Online_Setup.exe"><strong>⬇️ Tải Bản Cài Đặt Nhanh v1.3.8 (17.65 MB)</strong></a><span class="td-cta-sep"> &nbsp;|&nbsp; </span><a class="td-btn td-btn-secondary" href="https://www.youtube.com/@TDMangaStudio"><strong>🎬 Xem Video Hướng Dẫn</strong></a>
 </p>
 
 <p class="td-quick-nav">
@@ -31,7 +31,7 @@
   <a href="#lien-he">💬 Liên Hệ Mua Key</a>
 </p>
 
-<img src="screenshots/01_Giao_dien_chinh_TD_Manga_Studio_PRO.png" alt="Giao diện chính phần mềm dịch truyện tranh TD Manga Studio v1.3.7 PRO trên Windows" width="100%" />
+<img src="screenshots/01_Giao_dien_chinh_TD_Manga_Studio_PRO.png" alt="Giao diện chính phần mềm dịch truyện tranh TD Manga Studio v1.3.8 PRO trên Windows" width="100%" />
 
 </div>
 
@@ -47,37 +47,37 @@ Khác với các công cụ chỉ dịch thô từng ô chữ rời rạc, **TD 
 
 <a id="tai-xuong"></a>
 
-## ⬇️ Tải Xuống Phiên Bản Mới Nhất (v1.3.7 PRO)
+## ⬇️ Tải Xuống Phiên Bản Mới Nhất (v1.3.8 PRO)
 
 ### Cách 1: Trình Cài Đặt Nhanh Online Setup ⭐ *(Khuyên dùng — 1 click tự động cài trọn bộ)*
 Tải duy nhất 1 file nhỏ gọn, tự động tải trọn bộ cài đặt từ GitHub Releases với tốc độ cao, kiểm tra nguyên vẹn SHA-256, hỗ trợ tạm dừng/tiếp tục và tự cài đặt hoàn chỉnh:
 
 | Tệp cài đặt | Dung lượng | Tải xuống |
 | :--- | :---: | :---: |
-| **`TD_Manga_Studio_Online_Setup.exe`** *(v1.3.7 PRO)* | `17.65 MB` | **[⬇️ Tải Ngay](https://github.com/caotiendat2000/TD-Manga-Studio/releases/download/v1.3.7/TD_Manga_Studio_Online_Setup.exe)** |
+| **`TD_Manga_Studio_Online_Setup.exe`** *(v1.3.8 PRO)* | `17.65 MB` | **[⬇️ Tải Ngay](https://github.com/caotiendat2000/TD-Manga-Studio/releases/download/v1.3.8/TD_Manga_Studio_Online_Setup.exe)** |
 
 ### Cách 2: Bộ Cài Đặt Full Offline (3 tệp — Không cần mạng khi cài sang nhiều máy)
 Nếu bạn muốn lưu bộ cài đặt đầy đủ vào USB / ổ cứng để cài offline, tải đủ **cả 3 tệp sau để chung 1 thư mục** rồi chạy `TD_Manga_Studio_Setup.exe`:
 
 | Tệp cài đặt | Dung lượng | Tải xuống |
 | :--- | :---: | :---: |
-| `TD_Manga_Studio_Setup.exe` | `2.96 MB` | [⬇️ Tải xuống](https://github.com/caotiendat2000/TD-Manga-Studio/releases/download/v1.3.7/TD_Manga_Studio_Setup.exe) |
-| `TD_Manga_Studio_Setup-1.bin` | `1.95 GiB` | [⬇️ Tải xuống](https://github.com/caotiendat2000/TD-Manga-Studio/releases/download/v1.3.7/TD_Manga_Studio_Setup-1.bin) |
-| `TD_Manga_Studio_Setup-2.bin` | `1.37 GiB` | [⬇️ Tải xuống](https://github.com/caotiendat2000/TD-Manga-Studio/releases/download/v1.3.7/TD_Manga_Studio_Setup-2.bin) |
+| `TD_Manga_Studio_Setup.exe` | `2.96 MB` | [⬇️ Tải xuống](https://github.com/caotiendat2000/TD-Manga-Studio/releases/download/v1.3.8/TD_Manga_Studio_Setup.exe) |
+| `TD_Manga_Studio_Setup-1.bin` | `1.95 GiB` | [⬇️ Tải xuống](https://github.com/caotiendat2000/TD-Manga-Studio/releases/download/v1.3.8/TD_Manga_Studio_Setup-1.bin) |
+| `TD_Manga_Studio_Setup-2.bin` | `1.37 GiB` | [⬇️ Tải xuống](https://github.com/caotiendat2000/TD-Manga-Studio/releases/download/v1.3.8/TD_Manga_Studio_Setup-2.bin) |
 
 <details>
-<summary><strong>🔐 Xem mã kiểm tra toàn vẹn SHA-256 (tất cả 4 tệp v1.3.7 PRO)</strong></summary>
+<summary><strong>🔐 Xem mã kiểm tra toàn vẹn SHA-256 (tất cả 4 tệp v1.3.8 PRO)</strong></summary>
 <pre><code>TD_Manga_Studio_Online_Setup.exe (17.65 MB)
-SHA-256: 3726324ec8413efedec9816207c7ab96142173f5f481a6c555ec1525185dc6d3
+SHA-256: fd56933222656ab065bfe9a36d8277baca5ed60a9aafa91aef9476b3f749bae3
 
 TD_Manga_Studio_Setup.exe (2.96 MB)
-SHA-256: 602c5d3092f0042b9a906e57303bd86666566be12389c7cb1a570fb5af6c16ec
+SHA-256: 76bf28507141e010d5af08cc2e6b7e6a979285a27bc3acc56b0b36a29c0a6622
 
 TD_Manga_Studio_Setup-1.bin (1.95 GiB)
-SHA-256: e0c1f3bd63441a98d8cb277a7901997367609aae67e70d8194c8484a185edac7
+SHA-256: c728b63600c1021a8af5766358b32f56ffa0b80576cc32d9fb90539ac77e46da
 
 TD_Manga_Studio_Setup-2.bin (1.37 GiB)
-SHA-256: 81c6b1743eff5fe5ba9f79dc73acddb8ec6cbdc81f0f9b779a2ebab96176f0f9</code></pre>
+SHA-256: ded822729b54af3e6a73c0ec588346138379133acdb5abca0ebac140d176c881</code></pre>
 </details>
 
 ---
@@ -104,6 +104,7 @@ SHA-256: 81c6b1743eff5fe5ba9f79dc73acddb8ec6cbdc81f0f9b779a2ebab96176f0f9</code>
 - **TyperTools tích hợp:** Đổ toàn bộ kịch bản lời thoại vào đúng từng bóng thoại chỉ trong tích tắc, tự động căn giữa và tối ưu cỡ chữ vừa khít khung thoại.
 - **Thao tác biên tập trực tiếp siêu nhanh:** Hỗ trợ **con trỏ gõ `|` trực tiếp ngay trên tranh**, **menu chuột phải 3 cột** gọn gàng và **Sao chép / Cắt / Dán / Nhân bản hộp thoại xuyên trang (`Ctrl+C` / `Ctrl+X` / `Ctrl+V` / `Ctrl+D`)** giữ nguyên 100% hiệu ứng SFX & Gradient.
 - **Tô màu chuyển sắc Gradient 360°** tùy biến góc xoay & nhiều điểm dừng màu, **lồng ảnh họa tiết (Clipping Mask)** vào chữ tiêu đề cực bắt mắt.
+- **📐 Bẻ / Méo chữ chuyên sâu (Bend & Perspective Text Studio):** Kéo 4 góc phối cảnh 3D chuẩn Homography, trượt 4 cạnh hình bình hành nghiêng góc thật, uốn lưới tự do 3×3 (9 điểm) và 6 kiểu uốn có sẵn (Vòm cung, Cầu vồng, Lá cờ, Lượn sóng, Phồng/Thóp, Dốc chéo), xuất ảnh & `.PSD` sắc nét đồng bộ 100% với **Che chữ dưới tranh**.
 - **Kho 23 hiệu ứng chữ SFX có sẵn** — nổi bật với **#23 Lăng kính RGB tách sắc 3 lớp kiểu Manhwa**, tan biến, uốn cong theo đường dẫn, viền nhiều lớp, đổ bóng, phát sáng, nghiêng phối cảnh... kèm bộ **font chữ truyện tranh Việt hóa tuyển chọn** (tự thêm font `.ttf`/`.otf` tùy thích).
 
 ### 5. 🧩 Quy Trình Làm Việc Nhóm, Kiểm Lỗi QC, Webtoon & Xuất File Thiết Kế `.PSD` Nhiều Layer
@@ -179,7 +180,7 @@ SHA-256: 81c6b1743eff5fe5ba9f79dc73acddb8ec6cbdc81f0f9b779a2ebab96176f0f9</code>
   Xem nhanh bộ video từng bước trên <a href="https://www.youtube.com/@TDMangaStudio"><strong>🎬 YouTube @TDMangaStudio</strong></a> hoặc đọc chi tiết <a href="https://docs.google.com/document/d/1M24w0JOBJvWm7WKhD0TQ8R46eN5hpdAVg_fxj4GOcww/edit?usp=sharing"><strong>📘 Giáo Án Toàn Tập TD Manga Studio</strong></a> để làm chủ trọn bộ quy trình Clean – Dịch – Typeset chỉ sau 10 phút.</p>
 </div>
 
-1. Tải về **[`TD_Manga_Studio_Online_Setup.exe`](https://github.com/caotiendat2000/TD-Manga-Studio/releases/download/v1.3.7/TD_Manga_Studio_Online_Setup.exe)** (hoặc 3 file của bộ cài Full Offline).
+1. Tải về **[`TD_Manga_Studio_Online_Setup.exe`](https://github.com/caotiendat2000/TD-Manga-Studio/releases/download/v1.3.8/TD_Manga_Studio_Online_Setup.exe)** (hoặc 3 file của bộ cài Full Offline).
 2. Chạy trình cài đặt, chọn thư mục muốn cài đặt *(có thể chọn ổ `C:`, `D:`, `E:`... tùy ý)* rồi bấm **Bắt Đầu Tải & Cài Đặt**.
 3. Sau khi cài xong, mở **TD Manga Studio** từ màn hình Desktop:
    - Máy mới sẽ được kích hoạt tự động **3 ngày dùng thử miễn phí đầy đủ tính năng** để bạn trải nghiệm thực tế trên truyện của mình.
@@ -217,7 +218,7 @@ TD Manga Studio hỗ trợ nhận diện chữ (OCR) và dịch trọn bộ truy
 **Có.** Phần mềm hỗ trợ xuất **file thiết kế `.PSD` nhiều layer** tách riêng ảnh gốc, nền sạch đã xóa chữ và từng lớp chữ, giúp nhóm dịch dễ dàng mở lại trên các trình biên tập đồ họa hỗ trợ `.PSD` để tinh chỉnh khi cần.
 
 ### Làm thế nào để dùng thử TD Manga Studio miễn phí trên Windows?
-Bạn chỉ cần tải tệp **[`TD_Manga_Studio_Online_Setup.exe`](https://github.com/caotiendat2000/TD-Manga-Studio/releases/download/v1.3.7/TD_Manga_Studio_Online_Setup.exe)** từ trang GitHub Releases chính thức và cài đặt. Máy cài mới sẽ tự động được kích hoạt **3 ngày dùng thử miễn phí** đầy đủ tính năng.
+Bạn chỉ cần tải tệp **[`TD_Manga_Studio_Online_Setup.exe`](https://github.com/caotiendat2000/TD-Manga-Studio/releases/download/v1.3.8/TD_Manga_Studio_Online_Setup.exe)** từ trang GitHub Releases chính thức và cài đặt. Máy cài mới sẽ tự động được kích hoạt **3 ngày dùng thử miễn phí** đầy đủ tính năng.
 
 ### TD Manga Studio có hỗ trợ cắt ghép trang Webtoon dài và chèn logo nhóm dịch không?
 **Có.** Tiện ích **Webtoon & Đóng dấu (`F12`)** hỗ trợ ghép và cắt trang dài thông minh tự động né bóng thoại, đồng thời đóng logo hoặc watermark hàng loạt cho cả chương truyện.
