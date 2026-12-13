@@ -4,6 +4,26 @@ Tất cả các bản phát hành chính thức của **TD Manga Studio** cho Wi
 
 ---
 
+## [v1.3.9 PRO] — 13/12/2026
+
+### Tính năng mới & Cải thiện nổi bật
+- **🔤 Lưu Giãn chữ & Giãn dòng trong mục Ghim Font (TyperTools):**
+  - Bổ sung thanh chỉnh & lưu sẵn **Giãn chữ (`-6..+20px`)** và **Giãn dòng (`-10..+30px`)** trực tiếp trong hộp thoại **Thêm / Sửa Loại Chữ Thoại** kèm xem trước 2 dòng WYSIWYG.
+  - Áp dụng đồng loạt nhiều ô thoại và đồng bộ tức thì bảng Thuộc tính bên phải, tương thích ngược hoàn toàn với dữ liệu font cũ.
+- **🔍 Nâng cấp toàn diện Quét chữ sót (`L`) — Quét trọn 1 lượt, tự động 100%:**
+  - Vá triệt để lỗi gốc xoá trắng bản đồ xác suất chữ `raw` của CTD khi quét, chấm dứt tình trạng rơi rụng dòng đầu/cuối và 4 góc chữ trong bóng thoại.
+  - Tự động vớt trọn dấu câu & chữ đơn lẻ (`?`, `!`, `...`, furigana) và mảnh vụn mực siêu nhỏ lọt trong bóng thoại trắng đã xác thực, tăng lát soi 1:1 quanh bóng thoại (`4 → 10`) và thu gọn viền chắn để không cắt chữ sát mép.
+  - Khoá khe hở `1px` trên đường viền bóng thoại trắng trong flood-fill YOLO, chặn hoàn toàn chọn nhầm đầu chibi / nét vẽ bám ngoài mép bóng thoại.
+- **🪄 Nâng cấp Đũa thần (`Wand`):**
+  - Giữ độ phân giải gốc **1:1 tới cạnh ngắn `1280px`**, mở trần bán kính kéo cọ (`15px → 36px`), nâng `auto_cluster` (`10` bước / `14px`) và cứu nét chữ màu + dấu chấm rời (`i`, `!`, `゛`) trên nền chuyển sắc mà không lem viền.
+- **⚡ Tăng tốc độ xoá AI LaMa vượt trội (giữ 100% chất lượng, không tô phẳng sai màu):**
+  - Gom ghép không gian (**Spatial Tile-Packing**) các cụm gần nhau vào chung tile LaMa `512×512` (khoá cứng từng pixel nền giữa các cụm), chốt mốc cỡ tile chuẩn (`384/512/640/768/1024/1280`) + warm-up 2 cỡ, đệm RAM container hình học và khoá ngoài đa giác theo ROI cục bộ.
+- **Bảo mật V139 & Online Setup v1.3.9:**
+  - Đóng gói Full Bảo Mật V139 (20 kho AES-256-GCM Vault `TD_VAULT_V139`, 66/66 module PyArmor 9.2.7, xoay khóa IPC `V139`, ghim SHA-256 sidecar, phân quyền chuẩn WDAC/Smart App Control).
+  - Cập nhật `TD_Manga_Studio_Online_Setup.exe` v1.3.9 tải tốc độ cao từ GitHub Releases `v1.3.9` kèm xác thực đầy đủ kích thước, `tail_hash` và `SHA-256`.
+
+---
+
 ## [v1.3.8 PRO] — 08/12/2026
 
 ### Tính năng mới & Cải thiện nổi bật
